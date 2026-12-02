@@ -1,0 +1,12 @@
+venv/
+.git/
+__pycache__/
+*.pyc
+.pytest_cache/
+rapports/
+tests/
+Jenkinsfile
+.gitignore
+requirements.txt
+streamlit.log
+streamlit.pid
