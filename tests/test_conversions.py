@@ -4,7 +4,7 @@ from conversions import celsius_vers_fahrenheit, celsius_vers_kelvin, fahrenheit
 
 
 def test_eau_qui_gele():
-    assert celsius_vers_fahrenheit(0) == 999  # Échec volontaire (étape 6)
+    assert celsius_vers_fahrenheit(0) == 32
 
 
 def test_eau_qui_bout():
